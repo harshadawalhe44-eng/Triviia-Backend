@@ -8,7 +8,7 @@ import com.example.triviia.service.ContactService;
 
 @RestController
 @RequestMapping("/api/contact")
-@CrossOrigin(origins = "http://127.0.0.1:5502", allowCredentials = "true") // Allow cross-origin requests from your frontend
+@CrossOrigin(origins = "http://127.0.0.1:5501", allowCredentials = "true") // Allow cross-origin requests from your frontend
 public class ContactController {
 
     private final ContactService contactService;

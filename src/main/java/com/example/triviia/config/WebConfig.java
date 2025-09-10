@@ -9,7 +9,7 @@ public class WebConfig implements WebMvcConfigurer {
     @Override
     public void addCorsMappings(CorsRegistry registry) {
         registry.addMapping("/api/**")
-                .allowedOrigins("http://localhost:5502", "http://127.0.0.1:5502") // Replace with your frontend's URL
+                .allowedOrigins("http://localhost:5501", "http://127.0.0.1:5501") // Replace with your frontend's URL
                 .allowedMethods("GET", "POST", "PUT", "DELETE")
                 .allowedHeaders("*")
                 .allowCredentials(true);

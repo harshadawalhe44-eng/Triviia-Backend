@@ -28,7 +28,7 @@ import com.example.triviia.service.EmailService;
 
 @RestController
 @RequestMapping("/api/apply")
-@CrossOrigin(origins = "http://127.0.0.1:5502", allowCredentials = "true")
+@CrossOrigin(origins = "http://127.0.0.1:5501", allowCredentials = "true")
 public class ApplicationController {
 
     @Autowired

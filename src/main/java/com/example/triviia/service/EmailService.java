@@ -33,7 +33,8 @@ public class EmailService {
         MimeMessageHelper helper = new MimeMessageHelper(mimeMessage, true);
 
         helper.setFrom( "triviiawebapp@gmail.com","Triviia WebSite");// Replace with your Gmail
-        helper.setTo("triviiatechnology@gmail.com"); // Recipient
+        helper.setTo("triviiatechnology@gmail.com");
+        helper.setReplyTo(email); // Recipient
         helper.setSubject(subject);
         helper.setText(body);
 

@@ -57,6 +57,7 @@ public class ContactService {
             helper.setFrom(new InternetAddress("triviiawebapp@gmail.com", "Triviia WebSite")); // ✅ With display name
             helper.setSubject(subject);
             message.setText(body);
+            helper.setReplyTo(email);
 
             mailSender.send(message);
         } catch (MessagingException | UnsupportedEncodingException e) {
